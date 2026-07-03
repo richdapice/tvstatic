@@ -21,7 +21,7 @@ tvstatic
 tvstatic [options]
 
   --intensity <f>    brightness of the noise, 0..1        (default: 0.45)
-  --fps <n>          frames per second                    (default: 24)
+  --fps <n>          frames per second                    (default: 12)
   --roll <f>         roll-bar strength, 0 disables it     (default: 0.5)
   --ascii            use an ASCII ramp instead of grayscale blocks
   -h, --help         show this help

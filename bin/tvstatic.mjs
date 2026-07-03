@@ -22,7 +22,7 @@ Usage: tvstatic [options]
 
 Options:
   --intensity <f>    brightness of the noise, 0..1        (default: 0.45)
-  --fps <n>          frames per second                    (default: 24)
+  --fps <n>          frames per second                    (default: 12)
   --roll <f>         roll-bar strength, 0 disables it     (default: 0.5)
   --ascii            use an ASCII ramp instead of grayscale blocks
   -h, --help         show this help
@@ -39,7 +39,7 @@ if (has('-v', '--version')) {
 }
 
 const INTENSITY = Math.min(1, Math.max(0, parseFloat(opt(['--intensity'], '0.45'))));
-const FPS = Math.min(60, Math.max(1, parseInt(opt(['--fps'], '24'), 10) || 24));
+const FPS = Math.min(60, Math.max(1, parseInt(opt(['--fps'], '12'), 10) || 12));
 const ROLL = Math.min(1, Math.max(0, parseFloat(opt(['--roll'], '0.5'))));
 const ASCII = has('--ascii');
 const TICK_MS = Math.round(1000 / FPS);
@@ -76,7 +76,7 @@ function buildScene(w, h, now) {
   // roll bar: a soft bright band that drifts down the screen and wraps, echoing
   // the vertical hold of an analog TV. Position is a pure function of `now`.
   const period = h + 8;
-  const bandCenter = ((now / 60) % period);
+  const bandCenter = ((now / 90) % period);
   const bandHalf = 3;
 
   for (let y = 0; y < h; y++) {
