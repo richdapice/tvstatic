@@ -1,0 +1,38 @@
+{
+  "name": "@richdapice/tvstatic",
+  "version": "1.0.0",
+  "description": "Soft, dependency-free terminal TV static (grayscale noise + a drifting roll bar).",
+  "type": "module",
+  "bin": {
+    "tvstatic": "bin/tvstatic.mjs"
+  },
+  "files": [
+    "bin/"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "scripts": {
+    "start": "node bin/tvstatic.mjs"
+  },
+  "keywords": [
+    "terminal",
+    "cli",
+    "animation",
+    "ansi",
+    "tv",
+    "static",
+    "noise",
+    "screensaver"
+  ],
+  "author": "richdapice",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/richdapice/tvstatic.git"
+  },
+  "bugs": {
+    "url": "https://github.com/richdapice/tvstatic/issues"
+  },
+  "homepage": "https://github.com/richdapice/tvstatic#readme"
+}
